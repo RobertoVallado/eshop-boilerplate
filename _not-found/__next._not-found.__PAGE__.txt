@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/eshop-boilerplate/_next/static/chunks/0zlp8cjuacp_b.js"
+3:I[64899,["$2"],"CartProvider"]
+4:I[57957,["$2"],"default"]
+5:I[94818,["$2"],"default"]
+6:"/eshop-boilerplate/_next/static/chunks/25lgpnvnyydwi.js"
+7:I[95340,["$2","$6"],""]
+e:I[29689,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[29689,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[29689,["$2"],"$14"]
+:HL["/eshop-boilerplate/_next/static/chunks/1mlrj1t92ca5p.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"wrap page prose","children":[["$","h1",null,{"children":"No encontramos esta página"}],["$","p",null,{"className":"muted","children":"Puede que el producto ya no esté disponible."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Ir a la tienda"}]]}],[["$","script","script-0",{"src":"/eshop-boilerplate/_next/static/chunks/25lgpnvnyydwi.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/eshop-boilerplate/_next/static/chunks/1mlrj1t92ca5p.css","precedence":"next"}],["$","script","script-0",{"src":"/eshop-boilerplate/_next/static/chunks/0zlp8cjuacp_b.js","async":true}]],["$","html",null,{"lang":"es-MX","className":"mRW8-a_variable f4k-Ea_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Saltar al contenido"}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"wrap page prose","children":[["$","h1",null,{"children":"No encontramos esta página"}],["$","p",null,{"className":"muted","children":"Puede que el producto ya no esté disponible."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Ir a la tienda"}]]}],[]]}]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2a1a22"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LOE Boutique · Lencería y más"}],["$","meta","1",{"name":"description","content":"LOE Boutique: lencería y más desde Mérida, Yucatán. Tallas de contorno y copa, guía de tallas y envío discreto a todo México."}],["$","meta","2",{"name":"robots","content":"noindex"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"uaL5mUtR6UEGzyRi_rUqh"}
+10:null
+9:300
+17:true
+9:C
+b:"$undefined"
+8:"$undefined"
+16:"$undefined"
+11:"$undefined"

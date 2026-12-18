@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/eshop-boilerplate/_next/static/chunks/0zlp8cjuacp_b.js"
+3:I[64899,["$2"],"CartProvider"]
+4:I[57957,["$2"],"default"]
+5:I[94818,["$2"],"default"]
+6:"/eshop-boilerplate/_next/static/chunks/3b5lttczh80vt.js"
+7:I[95340,["$2","$6"],""]
+b:I[60870,["$2","$6"],"BagLink"]
+c:I[10343,["$2","$6"],"Newsletter"]
+12:"/eshop-boilerplate/_next/static/chunks/3xsg4ifpt7j3a.js"
+13:I[11837,["$2","$6","$12"],"CheckoutForm"]
+14:I[29689,["$2"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[29689,["$2"],"$18"]
+1a:"MetadataBoundary"
+1b:I[29689,["$2"],"$1a"]
+:HL["/eshop-boilerplate/_next/static/chunks/1mlrj1t92ca5p.css","style"]
+9:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap page","children":[["$","h1",null,{"children":"Pago"}],["$","$L13",null,{}]]}],[["$","script","script-0",{"src":"/eshop-boilerplate/_next/static/chunks/3xsg4ifpt7j3a.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+e:[["children",{"s":"pago","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$10","s":"$9"},"c":"$Q11"}]]
+a:[["children",{"s":"(shop)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/eshop-boilerplate/_next/static/chunks/3b5lttczh80vt.js","async":true}]],[[["$","div",null,{"className":"demo-bar","children":["Demo: productos, precios y existencias de ejemplo. No se realiza ningún cobro. ·"," ",["$","$L7",null,{"href":"/demo/inventario","children":"Ver el panel de inventario"}]]}],["$","div",null,{"className":"announce","children":"Desde Mérida, Yucatán · Empaque discreto · Envíos a todo México"}],["$","header",null,{"className":"header","children":[["$","$L7",null,{"href":"/","className":"brand","aria-label":"LOE Boutique, inicio","style":{},"children":[["$","span",null,{"style":{"fontSize":30},"children":"LOE"}],["$","span",null,{"className":"brand-sub","children":"Boutique"}]]}],["$","nav",null,{"aria-label":"Principal","className":"nav","children":[[["$","$L7","brasieres",{"href":"/c/brasieres","children":"Brasieres"}],["$","$L7","bodies",{"href":"/c/bodies","children":"Bodies"}],["$","$L7","pantis",{"href":"/c/pantis","children":"Pantis"}],["$","$L7","pijamas",{"href":"/c/pijamas","children":"Pijamas y descanso"}]],["$","$L7",null,{"href":"/guia-de-tallas","children":"Guía de tallas"}]]}],["$","$Lb",null,{}]]}]],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"wrap page prose","children":[["$","h1",null,{"children":"No encontramos esta página"}],["$","p",null,{"className":"muted","children":"Puede que el producto ya no esté disponible."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Ir a la tienda"}]]}],[]]}]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"footer-inner","children":[["$","div",null,{"style":{"flex":"1 1 320px","display":"flex","flexDirection":"column","gap":12},"children":[["$","div",null,{"children":["$","$L7",null,{"href":"/","className":"brand","aria-label":"LOE Boutique, inicio","style":{},"children":[["$","span",null,{"style":{"fontSize":26},"children":"LOE"}],["$","span",null,{"className":"brand-sub","children":"Boutique"}]]}]}],["$","span",null,{"className":"small muted","children":["LOE Boutique"," · ","Lencería y más"," · ","Mérida, Yucatán"]}],["$","$Lc",null,{}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","strong",null,{"children":"Tienda"}],[["$","$L7","brasieres",{"href":"/c/brasieres","children":"Brasieres"}],["$","$L7","bodies",{"href":"/c/bodies","children":"Bodies"}],["$","$L7","pantis",{"href":"/c/pantis","children":"Pantis"}],["$","$L7","pijamas",{"href":"/c/pijamas","children":"Pijamas y descanso"}]]]}],["$","div",null,{"children":[["$","strong",null,{"children":"Ayuda"}],["$","$L7",null,{"href":"/guia-de-tallas","children":"Guía de tallas"}],["$","$L7",null,{"href":"/envios","children":"Envíos"}],["$","$L7",null,{"href":"/devoluciones","children":"Cambios y devoluciones"}],["$","$L7",null,{"href":"/privacidad","children":"Aviso de privacidad"}],["$","a",null,{"href":"https://www.instagram.com/loebou/","rel":"noopener","children":"Escríbenos por Instagram"}]]}],["$","div",null,{"children":[["$","strong",null,{"children":"Síguenos"}],["$","a",null,{"href":"https://www.instagram.com/loebou/","rel":"noopener","children":["Instagram ","@loebou"]}],["$","$L7",null,{"href":"/demo/inventario","children":"Panel (demo)"}]]}]]}]]}]}]]]}],"p":"$@d","v":null,"s":"$9"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/eshop-boilerplate/_next/static/chunks/1mlrj1t92ca5p.css","precedence":"next"}],["$","script","script-0",{"src":"/eshop-boilerplate/_next/static/chunks/0zlp8cjuacp_b.js","async":true}]],["$","html",null,{"lang":"es-MX","className":"mRW8-a_variable f4k-Ea_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Saltar al contenido"}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"wrap page prose","children":[["$","h1",null,{"children":"No encontramos esta página"}],["$","p",null,{"className":"muted","children":"Puede que el producto ya no esté disponible."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Ir a la tienda"}]]}],[]]}]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2a1a22"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pago · LOE Boutique"}],["$","meta","1",{"name":"description","content":"LOE Boutique: lencería y más desde Mérida, Yucatán. Tallas de contorno y copa, guía de tallas y envío discreto a todo México."}],["$","meta","2",{"name":"robots","content":"noindex"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"uaL5mUtR6UEGzyRi_rUqh"}
+16:null
+9:300
+1d:true
+9:C
+f:"$undefined"
+d:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+17:"$undefined"
