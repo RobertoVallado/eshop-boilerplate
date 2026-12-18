@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.shared/
+.DS_Store
+
+# Private notes: business, tax and planning details. Keep local only; never commit.
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+Lingerie shop build plan.md
+*.private.md
+docs/private/

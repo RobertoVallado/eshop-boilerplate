@@ -1,0 +1,14 @@
+{
+  "name": "lingerie-shop",
+  "private": true,
+  "description": "Monorepo: Medusa v2 backend, Next.js storefront, infra. Convenience scripts only; each app has its own dependencies.",
+  "scripts": {
+    "dev": "docker compose -f infra/docker-compose.dev.yml up --build",
+    "dev:down": "docker compose -f infra/docker-compose.dev.yml down",
+    "dev:reset": "docker compose -f infra/docker-compose.dev.yml down -v",
+    "demo:dev": "npm --prefix apps/storefront run dev",
+    "demo:build": "npm --prefix apps/storefront run build:demo",
+    "catalog": "node data/generate-catalog.mjs",
+    "demo:deploy": "scripts/deploy-demo.sh"
+  }
+}

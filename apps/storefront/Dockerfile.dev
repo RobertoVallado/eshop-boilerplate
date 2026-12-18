@@ -1,0 +1,6 @@
+# Development image: source is bind-mounted, dependencies live in a named volume.
+FROM node:22-bookworm-slim
+WORKDIR /repo/apps/storefront
+ENV NODE_ENV=development NEXT_TELEMETRY_DISABLED=1
+EXPOSE 8000
+CMD ["sh", "-c", "if [ ! -d node_modules/next ] || [ package.json -nt node_modules/.installed ]; then npm install --no-audit --no-fund && touch node_modules/.installed; fi; exec npx next dev -H 0.0.0.0 -p 8000"]

@@ -1,0 +1,54 @@
+# Builds the static mock storefront (no backend, sample data) and publishes it to GitHub Pages.
+# Runs on every push to loe-development, or by hand from the Actions tab.
+name: Demo on GitHub Pages
+
+on:
+  push:
+    branches: [loe-development]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/storefront/package-lock.json
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Install
+        working-directory: apps/storefront
+        run: npm ci --no-audit --no-fund
+      - name: Build static demo
+        working-directory: apps/storefront
+        env:
+          STATIC_EXPORT: "1"
+          CATALOG_SOURCE: mock
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: npx next build && touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: apps/storefront/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,91 @@
+# Local development stack: Postgres + Redis + Medusa backend + Next.js storefront.
+# Start: docker compose -f infra/docker-compose.dev.yml up --build   (or: npm run dev from the repo root)
+# Reset everything (DB, seed, installed deps): docker compose -f infra/docker-compose.dev.yml down -v
+#
+# Ports are bound to 127.0.0.1 only. Postgres and Redis are not published at all.
+# Bind mounts use :z so they work with SELinux (Fedora) and rootless Podman.
+name: lingerie-shop-dev
+
+services:
+  postgres:
+    image: docker.io/library/postgres:17-alpine
+    environment:
+      POSTGRES_USER: medusa
+      POSTGRES_PASSWORD: medusa
+      POSTGRES_DB: medusa
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U medusa -d medusa"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: docker.io/library/redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build:
+      context: ../apps/backend
+      dockerfile: Dockerfile.dev
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgres://medusa:medusa@postgres:5432/medusa
+      REDIS_URL: redis://redis:6379
+      STORE_CORS: http://localhost:8000
+      ADMIN_CORS: http://localhost:9000
+      AUTH_CORS: http://localhost:9000
+      MEDUSA_DISABLE_TELEMETRY: "true"
+      JWT_SECRET: dev-only-jwt-secret
+      COOKIE_SECRET: dev-only-cookie-secret
+      CATALOG_FILE: /repo/data/catalog.json
+      PUBLISHABLE_KEY_FILE: /shared/publishable_key
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-cambia-esta-clave}
+    volumes:
+      - ../apps/backend:/repo/apps/backend:z
+      - ../data:/repo/data:ro,z
+      - backend_node_modules:/repo/apps/backend/node_modules
+      - shared:/shared
+    ports:
+      - "127.0.0.1:9000:9000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:9000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 60
+      start_period: 120s
+
+  storefront:
+    build:
+      context: ../apps/storefront
+      dockerfile: Dockerfile.dev
+    depends_on:
+      backend: { condition: service_healthy }
+    environment:
+      CATALOG_SOURCE: medusa
+      MEDUSA_BACKEND_URL: http://backend:9000
+      MEDUSA_PUBLISHABLE_KEY_FILE: /shared/publishable_key
+      WATCHPACK_POLLING: "true"
+    volumes:
+      - ../apps/storefront:/repo/apps/storefront:z
+      - ../data:/repo/data:ro,z
+      - storefront_node_modules:/repo/apps/storefront/node_modules
+      - storefront_next:/repo/apps/storefront/.next
+      - shared:/shared:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  pgdata:
+  backend_node_modules:
+  storefront_node_modules:
+  storefront_next:
+  shared:
