@@ -42,9 +42,13 @@ npm run demo:build     # static files in apps/storefront/out/
 
 ### Publish to GitHub Pages
 
-`.github/workflows/demo-pages.yml` builds the mock demo and deploys it to GitHub Pages on every push to `loe-development` (or run it by hand from the Actions tab).
+Live demo: https://robertovallado.github.io/eshop-boilerplate/
 
-To publish the built files to some other repo instead: `npm run demo:deploy -- <owner>/<repo>`.
+```bash
+npm run demo:deploy -- RobertoVallado/eshop-boilerplate
+```
+
+The script builds the mock demo and force-pushes **only the built files** to the `gh-pages` branch, which GitHub Pages serves. Run it again after any storefront change. It works for any `<owner>/<repo>` and uses your `gh` login.
 
 The demo is marked `noindex` and every page says it is a demo with sample data.
 

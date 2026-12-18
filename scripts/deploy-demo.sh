@@ -4,7 +4,7 @@
 #
 # Usage: scripts/deploy-demo.sh <owner>/<repo>
 #   e.g. scripts/deploy-demo.sh RobertoVallado/lingerie-shop-demo  → https://robertovallado.github.io/lingerie-shop-demo/
-# Needs: gh CLI logged in (run `gh auth setup-git` once so git can push over HTTPS).
+# Needs: gh CLI logged in.
 set -euo pipefail
 
 REPO="${1:?usage: scripts/deploy-demo.sh <owner>/<repo>}"
@@ -28,10 +28,12 @@ cd "$TMP"
 git init -q -b gh-pages
 git add -A
 git commit -q -m "Demo build $(date -u +%Y-%m-%dT%H:%MZ)"
-git push -q -f "https://github.com/$REPO.git" gh-pages
+# Use the gh CLI login for this push only (no global git config change)
+git -c credential.helper= -c credential.helper='!gh auth git-credential' push -q -f "https://github.com/$REPO.git" gh-pages
 
-# Turn on Pages for the gh-pages branch (no-op if it is already on)
-gh api -X POST "repos/$REPO/pages" -f "source[branch]=gh-pages" -f "source[path]=/" >/dev/null 2>&1 || true
+# Serve Pages from the gh-pages branch: update the site if it exists, otherwise create it
+gh api -X PUT "repos/$REPO/pages" -f build_type=legacy -f "source[branch]=gh-pages" -f "source[path]=/" >/dev/null 2>&1 \
+  || gh api -X POST "repos/$REPO/pages" -f "source[branch]=gh-pages" -f "source[path]=/" >/dev/null
 
 OWNER_LC="$(echo "$OWNER" | tr '[:upper:]' '[:lower:]')"
 echo "Published. It can take a minute to appear at: https://$OWNER_LC.github.io$BASE/"
